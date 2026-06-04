@@ -1,6 +1,6 @@
 # Final Project Pipeline
 
-This repository now contains a complete end-to-end implementation of the project described in `homework_instructions.md` and `myIdea.md`.
+This repository contains a complete end-to-end implementation of my final project of the responsible AI course at AIMS south Africa
 
 ## Run
 
